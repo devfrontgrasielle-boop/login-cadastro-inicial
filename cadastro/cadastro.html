@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es-py">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+    href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Cadastro</title>
+</head>
+
+<body>
+    <main class="container">
+        <form>
+            <h1>Criar conta MySpace</h1>
+            <div class="input-box">
+                <input type="text" name="Nome" required>
+                <label for="nome">Nome e Sobrenome:</label>
+            
+            </div>
+
+            <div class="input-box">
+                  <input type="email" name="email" required>
+                <label for="nome">E-mail:</label>
+            </div>
+
+            <div class="input-box">
+                  <input type="tel" name="telefone" required>
+                <label for="telefone">Telefone:</label>
+            </div>
+
+                            <div class="input-box">
+                  <input type="date" name="date" required>
+                <label for="nome"></label>
+            </div>
+
+                <div class="input-box">
+                <input type="text" name="endereço" required>
+                <label for="nome">Endereço</label>
+            </div>
+ <br>
+                <p><b>Áreas de Interesse</b></p>
+            <div class="remenber-forgot">
+                    <input type="radio" name="area" required>
+                     <label for="tech">Front-end</label>
+            </div>
+
+          <div class="remenber-forgot">
+                    <input type="radio" name="area"required>
+                    <label for="tech">Back-end</label>
+           </div>
+
+         <div class="remenber-forgot">
+                    <input type="radio" name="area" required>
+                    <label for="tech">Full-Stack</label>
+           </div>
+
+            </div>
+            <button type="submit" class="criar">Criar</button>
+        </form>
+    </main>
+       
+</body>
+</html>
